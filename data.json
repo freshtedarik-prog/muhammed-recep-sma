@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-18T19:53:49.559Z",
+  "guncelleme": "2026-11-29T10:20:47.141Z",
   "ilerleme": {
     "yuzde": 2.5,
     "toplanan": "",
@@ -115,6 +115,11 @@
     }
   ],
   "galeri": [
+    {
+      "src": "uploads/20261129102013-uyls.jpg",
+      "alt": "Kampanya afişi",
+      "link": "https://instagram.com/sma.muhammedrecep.biradli"
+    },
     {
       "src": "uploads/20261115104551-4wxw.jpg",
       "alt": "SMA Tip 2 mücadelemizde senin desteğine ihtiyacımız var afişi",
